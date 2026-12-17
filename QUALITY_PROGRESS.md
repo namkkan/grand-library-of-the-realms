@@ -36,3 +36,7 @@ Reviewed main `7009be27d215f87884de4bef50c8d9ea62af5114`, recent changes since t
 Coverage: fetched all 56 HTML/CSS/JS files at the pinned commit; scanned 48 HTML pages, 651 internal href/src references and 211 fragments: no missing targets. Parsed 13 executable JavaScript units without syntax errors. Visually checked the published Sirens desktop record: navy folio, gold border/headings and readable introduction. GitHub Pages run 42365117049 completed successfully for the reviewed commit. The original correction run 42046960838 was cancelled; publication is established by the later successful deployed head, not that cancelled run.
 
 No demonstrated new defect required a website change in this batch. Only this coverage log is updated. Pending: broader mobile/desktop reader-table visual checks, external resource availability, and deeper runtime interaction checks for new pages. Static parsing is not runtime testing; internal-link resolution is not factual verification.
+
+## 2026-12-17 — Bread reader navigation
+
+Reviewed new L. Sance bread collection at 73ea171c93910875cc1bcb92afe5e94cb565ffb8. Its Contents links returned to the start of the main element rather than the table of contents. Added a dedicated contents anchor and pointed all four return links to it. Checked the new anchor and link replacements; artwork and prose unchanged. Deployment status reported separately. Continue reviewing new culinary pages and mobile reader layouts.
