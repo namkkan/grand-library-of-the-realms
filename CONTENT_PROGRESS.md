@@ -51,3 +51,9 @@ Base 2c1168d194f455052c71a8b6ed3c11d3b7ce593a. Read current Siren record, progre
 ## 2026-11-14 — Kenku feather care in daily life
 
 Base 0ca31eef2f25fd1aa6bc36ed6b5a539a8bcee31e. Read KEN—002, content log, recent commits and current tree; no AGENTS.md. Expanded existing grooming section with optional companion preening and personal preferences. Added field-guide margin notes about sensitive working wings and journey planning during the already-established annual moult. No new anatomy, universal custom, named relationship or character trait. Original physiology, shared CSS, all IDs, URLs, scripts and illustration decisions preserved. HTML nesting checked; link/asset/ID lists exactly match baseline. Next batch: avoid further caution-only annotations; seek a distinct substantive gap before expanding.
+
+## 2026-12-17 — Tessik Vale, independent instrument maker
+
+Base: ac70795c360fe4542b7bf9676e74f9a624840101. Read current tree, recent commits, character template, Sapphiron and Maren records, Kenku guide and content log. Added an original Kenku individual record for Tessik Vale, a visiting reader and independent instrument maker. The record distinguishes personal habits and work from general Kenku customs. Linked the new record from the character index and Kenku guide. Used the shared character template and styles, with the original-illustration placeholder reserved for the creator. No changes to established characters or species biology.
+
+Validated HTML structure, IDs and relative links in the changed files before saving. Next batch: inspect current main and creator additions before selecting an existing gap or another original record.
