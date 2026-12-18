@@ -152,3 +152,39 @@ html body:not(#book-ink-exterior) :is(
     display: block !important;
   }
 }
+
+
+/* Culinary books print directly on paper sections as well as .paper panels.
+   Keep the shared sapphire frame outside these printed surfaces. */
+html body.culinary-book :is(.paper, .section[id^="recipe-"], .section > section) {
+  color: #352b20 !important;
+}
+html body.culinary-book :is(.paper, .section[id^="recipe-"], .section > section)
+  :is(p, li, dd, dt, td, th, small, strong, em, span, blockquote) {
+  color: #352b20 !important;
+}
+html body.culinary-book :is(.paper, .section[id^="recipe-"], .section > section)
+  :is(h1, h2, h3, h4, h5, h6) {
+  color: #554326 !important;
+}
+html body.culinary-book :is(.paper, .section[id^="recipe-"], .section > section)
+  :is(.note, .recipe-notes) {
+  background: #e8d8ba !important;
+  color: #352b20 !important;
+  border-color: #9a7944 !important;
+}
+html body.culinary-book :is(.paper, .section[id^="recipe-"], .section > section) a {
+  color: #65471e !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+html body.culinary-book .paper .department-entry {
+  background: #e8d8ba !important;
+  border-color: #9a7944 !important;
+  color: #352b20 !important;
+}
+html body.culinary-book .paper .department-entry:hover,
+html body.culinary-book .paper .department-entry:focus-visible {
+  background: #dfcba5 !important;
+}
