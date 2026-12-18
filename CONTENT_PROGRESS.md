@@ -57,3 +57,9 @@ Base 0ca31eef2f25fd1aa6bc36ed6b5a539a8bcee31e. Read KEN—002, content log, rece
 Base: ac70795c360fe4542b7bf9676e74f9a624840101. Read current tree, recent commits, character template, Sapphiron and Maren records, Kenku guide and content log. Added an original Kenku individual record for Tessik Vale, a visiting reader and independent instrument maker. The record distinguishes personal habits and work from general Kenku customs. Linked the new record from the character index and Kenku guide. Used the shared character template and styles, with the original-illustration placeholder reserved for the creator. No changes to established characters or species biology.
 
 Validated HTML structure, IDs and relative links in the changed files before saving. Next batch: inspect current main and creator additions before selecting an existing gap or another original record.
+
+## 2026-12-18 — Human learning and the baker's collection
+
+Base: 1a26dcc0ce11d83aac238544b0fd7e37ad15ff66. Read the current tree, recent commits, content log, human field guide and biology record, character template and the bread collection. No repository AGENTS.md was present. Added a short example of practical knowledge in the human learning section, linking the existing L. Sance collection and its explicitly adapted family recollections. No new biographical details or institutional affiliation were assigned to L. Sance. Shared field-guide layout, scripts, artwork and reserved material remain unchanged.
+
+Checked HTML structure, the new relative link and the collection's existing description. Next batch: inspect current main and select another substantive gap, preserving creator additions.
