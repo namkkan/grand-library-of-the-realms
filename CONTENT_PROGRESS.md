@@ -63,3 +63,9 @@ Validated HTML structure, IDs and relative links in the changed files before sav
 Base: 1a26dcc0ce11d83aac238544b0fd7e37ad15ff66. Read the current tree, recent commits, content log, human field guide and biology record, character template and the bread collection. No repository AGENTS.md was present. Added a short example of practical knowledge in the human learning section, linking the existing L. Sance collection and its explicitly adapted family recollections. No new biographical details or institutional affiliation were assigned to L. Sance. Shared field-guide layout, scripts, artwork and reserved material remain unchanged.
 
 Checked HTML structure, the new relative link and the collection's existing description. Next batch: inspect current main and select another substantive gap, preserving creator additions.
+
+## 2026-12-19 — Vela Morn, lamp shade maker
+
+Base: 2cfc33ef6e132109c761260179e2fb9b495a87b4. Read the current tree, recent commits, content log, Mycelial guide, Hyssop record, character index and shared template. No AGENTS.md was present. Added an original independent Mycelial craftswoman, Vela Morn, with a personal history, work, temperament and a reading-room commission. Connected her record from the character index and Mycelial guide. Her work is independent of Library staff appointments and does not establish a species-wide custom.
+
+Used the shared character template and reserved the original portrait for the creator. Checked HTML structure, IDs and relative links. No changes to Hyssop or established Mycelial biology. Next batch: inspect current main and creator additions before selecting another gap.
