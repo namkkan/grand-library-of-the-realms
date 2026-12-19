@@ -69,7 +69,11 @@
     button.setAttribute('aria-label', 'Back to top');
     button.title = 'Back to top';
     button.innerHTML = '<span aria-hidden="true">↑</span><span class="library-back-to-top-label"> Top</span>';
-    button.addEventListener('click', () => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+    button.addEventListener('click', () => {
+      const firstHeaderLink = document.querySelector('header a[href]');
+      if (document.activeElement === button && firstHeaderLink) firstHeaderLink.focus({ preventScroll: true });
+      window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
     document.body.appendChild(button);
     let ticking = false;
     const update = () => {
