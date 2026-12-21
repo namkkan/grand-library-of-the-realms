@@ -43,19 +43,28 @@
     button.setAttribute('aria-controls', nav.id);
     button.setAttribute('aria-expanded', 'false');
     button.innerHTML = '<span aria-hidden="true">☰</span><span>Menu</span>';
-    button.addEventListener('click', () => {
-      const open = button.getAttribute('aria-expanded') !== 'true';
+    const setMenuOpen = open => {
       button.setAttribute('aria-expanded', String(open));
       nav.classList.toggle('is-open', open);
       button.querySelector('span:last-child').textContent = open ? 'Close menu' : 'Menu';
+    };
+    button.addEventListener('click', () => setMenuOpen(button.getAttribute('aria-expanded') !== 'true'));
+    nav.addEventListener('click', event => {
+      if (event.target.closest('a[href]') && button.getAttribute('aria-expanded') === 'true') setMenuOpen(false);
     });
+    const closeOnEscape = event => {
+      if (event.key !== 'Escape' || button.getAttribute('aria-expanded') !== 'true') return;
+      event.preventDefault();
+      setMenuOpen(false);
+      button.focus();
+    };
+    button.addEventListener('keydown', closeOnEscape);
+    nav.addEventListener('keydown', closeOnEscape);
     nav.parentNode.insertBefore(button, nav);
     const desktop = window.matchMedia('(min-width: 761px)');
     const resetForViewport = () => {
       if (desktop.matches) {
-        nav.classList.remove('is-open');
-        button.setAttribute('aria-expanded', 'false');
-        button.querySelector('span:last-child').textContent = 'Menu';
+        setMenuOpen(false);
       }
     };
     if (desktop.addEventListener) desktop.addEventListener('change', resetForViewport);

@@ -14,3 +14,11 @@ Baseline: a3f03ffcdc63feb7807bc8e9cb04dc8d042e5925. Read current tree, recent co
 The shared back-to-top button was transparent but still keyboard-focusable before scrolling. Made it invisible to focus and assistive technology while hidden. When activated with keyboard focus, it now returns focus to the header's first link before scrolling. Reduced-motion behavior remains unchanged. Checked the modified script and visibility states. No character, species or illustration markup changed.
 
 Next: review runtime navigation and rendered reader layouts when a browser is available. Static checks do not establish visual correctness. Deployment outcome reported separately.
+
+## 2026-12-21 — Mobile menu dismissal
+
+Baseline: 10165d95bcdbcf92552bcf93dab4fcf52b08cd93. Read current tree, recent commits and quality log; no AGENTS.md was present. Reviewed the new Vela record, its index and species links, shared character styling and navigation code. Read all 55 HTML pages and checked 816 internal references and 380 fragments with no missing targets. All 10 inline script units parsed.
+
+The shared mobile menu stayed open after following an in-page link and could not be dismissed with Escape. Added link dismissal and Escape handling with focus returned to the menu button. Desktop navigation and the existing viewport reset are preserved. Checked script syntax and menu state transitions. No character or species layout changed.
+
+Next: inspect rendered layouts and keyboard navigation in a browser when available. External links and visual appearance were not verified by the static scan.
