@@ -69,3 +69,9 @@ Checked HTML structure, the new relative link and the collection's existing desc
 Base: 2cfc33ef6e132109c761260179e2fb9b495a87b4. Read the current tree, recent commits, content log, Mycelial guide, Hyssop record, character index and shared template. No AGENTS.md was present. Added an original independent Mycelial craftswoman, Vela Morn, with a personal history, work, temperament and a reading-room commission. Connected her record from the character index and Mycelial guide. Her work is independent of Library staff appointments and does not establish a species-wide custom.
 
 Used the shared character template and reserved the original portrait for the creator. Checked HTML structure, IDs and relative links. No changes to Hyssop or established Mycelial biology. Next batch: inspect current main and creator additions before selecting another gap.
+
+## 2026-12-21 — Iria Pell, coastal surveyor
+
+Base: 14fc136fac3139285de33e7ed1c9cd7fdde9199c. Read the current tree, recent commits, content log, Siren biological guide and character template and index. No AGENTS.md was present. Added an original Siren individual record for Iria Pell, a tidal surveyor corresponding with the Library. Linked her from the character index and the Siren guide. Her work is personal and coastal, with no universal cultural or biological claims.
+
+Used the shared character template and preserved the original portrait reservation. Checked HTML structure, IDs and relative links. The Sirens' cultural studies remain separate. Next batch: review current main and creator additions before selecting another gap.
