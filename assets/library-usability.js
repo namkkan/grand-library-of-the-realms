@@ -70,6 +70,22 @@
     if (desktop.addEventListener) desktop.addEventListener('change', resetForViewport);
     else if (desktop.addListener) desktop.addListener(resetForViewport);
   };
+  const setupFieldIndexes = () => {
+    document.querySelectorAll('details.field-index').forEach(index => {
+      index.addEventListener('click', event => {
+        if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        const link = event.target.closest('a[href^="#"]');
+        if (link && index.contains(link) && window.matchMedia('(max-width: 760px)').matches) index.open = false;
+      });
+      index.addEventListener('keydown', event => {
+        if (event.key !== 'Escape' || !index.open) return;
+        event.preventDefault();
+        index.open = false;
+        const summary = index.querySelector('summary');
+        if (summary) summary.focus();
+      });
+    });
+  };
   const setupBackToTop = () => {
     if (document.querySelector('.library-back-to-top')) return;
     const button = document.createElement('button');
@@ -103,7 +119,7 @@
       localStorage.setItem(key, JSON.stringify([page, ...history.filter(item => item && item.url !== page.url)].slice(0, 20)));
     } catch (error) {}
   };
-  const init = () => { recordVisit(); setupNavigation(); setupBackToTop(); };
+  const init = () => { recordVisit(); setupNavigation(); setupFieldIndexes(); setupBackToTop(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();

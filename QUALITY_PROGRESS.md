@@ -22,3 +22,11 @@ Baseline: 10165d95bcdbcf92552bcf93dab4fcf52b08cd93. Read current tree, recent co
 The shared mobile menu stayed open after following an in-page link and could not be dismissed with Escape. Added link dismissal and Escape handling with focus returned to the menu button. Desktop navigation and the existing viewport reset are preserved. Checked script syntax and menu state transitions. No character or species layout changed.
 
 Next: inspect rendered layouts and keyboard navigation in a browser when available. External links and visual appearance were not verified by the static scan.
+
+## 2026-12-22 — Field-index navigation
+
+Baseline: 0c248092c2d1fd2c5cf890ce61c84b5a0fdc60f9. Read the current tree, recent commits, quality log and shared navigation code; no AGENTS.md was present. Read all 56 HTML pages. Static checks covered 836 internal references, 388 fragments and 10 inline script units without missing targets or syntax errors. Reviewed the new Iria Pell record and its Siren and character-index links.
+
+Five species pages use a collapsible field index. Its links left the index open on narrow screens, and Escape did not dismiss it. The shared utility now closes the index after a normal fragment-link activation on mobile and returns focus to the summary when Escape is pressed. Native details controls remain usable without JavaScript.
+
+Checked the script and simulated open, close, keyboard and desktop behavior. No record layouts or illustrations changed. Rendered visual review remains pending when a browser is available. Deployment outcome reported separately.
