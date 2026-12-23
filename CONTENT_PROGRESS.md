@@ -81,3 +81,11 @@ Used the shared character template and preserved the original portrait reservati
 Base: 645a6e089d5bacb5da55b7f9c6b695486d683da2. Read current tree, recent commits, content log, Siren biological guide and shared field-guide styles. No AGENTS.md was present. Added SIR—002, a separate cultural field record with local examples of household meetings, travelling gatherings, language and exchange. The examples describe particular communities without treating habitat as a cultural identity. Linked the existing biological guide and Iria Pell's established work.
 
 Reused the shared sapphire and gold field-guide layout, marginal notes and native field index. No existing illustration or creator-reserved section changed. Checked HTML structure, IDs and relative links. Next batch: inspect current main and creator additions before selecting another gap.
+
+## 2026-12-23 — Mycelial communities
+
+Base: 86284f964f9db2340952cd6932c61b1669701ca5. Read current tree, recent commits, content log, Mycelial guide and shared field-guide styles. No AGENTS.md was present. Added MYC—002, a cultural companion with local examples of shared tenancy, workshop ownership, seasonal meetings and keeping household histories. The examples do not assign a common culture or network ability to all Mycelials.
+
+Linked the companion from MYC—001 and the existing Hyssop and Vela Morn records from the new guide. Shared sapphire/gold styles, field index and margin notes are retained. The origins of consciousness and ancient traces remain open. No creator-reserved material or illustrations were changed.
+
+Checked HTML structure, IDs and relative links. Next batch: inspect current main and creator additions before selecting another substantive gap.
