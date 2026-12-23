@@ -59,3 +59,38 @@ html body .folio .tabs button:focus-visible{outline:2px solid #8db9f0;outline-of
   .folio .spread:not(:has(.plate)) > aside > *{margin-top:8px;margin-bottom:8px}
   .folio .spread:has(.plate){align-items:start}
 }
+
+
+/* Readable, touch-friendly field indexes and links between companion records. */
+html body .folio .field-index summary {
+  font-size: 13px !important;
+  min-height: 44px;
+  padding: .65rem .25rem;
+  line-height: 1.5;
+}
+html body .folio .field-index .links a,
+html body .folio .record-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #786b54;
+  background: #172235 !important;
+  color: #dfc58f !important;
+  font: 14px/1.4 Arial, sans-serif !important;
+  text-decoration: none;
+}
+html body .folio .field-index .links a:hover,
+html body .folio .record-nav a:hover,
+html body .folio .field-index .links a:focus-visible,
+html body .folio .record-nav a:focus-visible {
+  background: #25374f !important;
+  color: #f1dfb5 !important;
+  border-color: #dfc58f !important;
+}
+html body .folio .record-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+}

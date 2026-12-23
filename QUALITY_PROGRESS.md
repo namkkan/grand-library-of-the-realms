@@ -30,3 +30,11 @@ Baseline: 0c248092c2d1fd2c5cf890ce61c84b5a0fdc60f9. Read the current tree, recen
 Five species pages use a collapsible field index. Its links left the index open on narrow screens, and Escape did not dismiss it. The shared utility now closes the index after a normal fragment-link activation on mobile and returns focus to the summary when Escape is pressed. Native details controls remain usable without JavaScript.
 
 Checked the script and simulated open, close, keyboard and desktop behavior. No record layouts or illustrations changed. Rendered visual review remains pending when a browser is available. Deployment outcome reported separately.
+
+## 2026-12-23 — Field-index readability
+
+Baseline: 1bae08fd76954d9a169fc197449030c443f30627. Read the current tree, recent commits, quality log and new Siren cultural record, its biological companion and shared field-guide styles. No AGENTS.md was present. Compared against the previous 56-page review. Only the cultural record, Siren guide and content log changed since that review.
+
+The new record's companion navigation had no shared styling, and field-index links used 11px labels with small targets. Added scoped 14px links with 44px minimum targets, readable index summaries and visible hover/focus states. The companion link uses the existing sapphire and gold palette. No portraits or character layouts changed.
+
+Checked the new record's links, anchors and shared stylesheet selectors. Browser rendering remains unverified. Next: review the field indexes at narrow widths when a browser is available. Deployment outcome reported separately.
