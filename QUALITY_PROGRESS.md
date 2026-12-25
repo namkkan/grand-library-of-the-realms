@@ -38,3 +38,9 @@ Baseline: 1bae08fd76954d9a169fc197449030c443f30627. Read the current tree, recen
 The new record's companion navigation had no shared styling, and field-index links used 11px labels with small targets. Added scoped 14px links with 44px minimum targets, readable index summaries and visible hover/focus states. The companion link uses the existing sapphire and gold palette. No portraits or character layouts changed.
 
 Checked the new record's links, anchors and shared stylesheet selectors. Browser rendering remains unverified. Next: review the field indexes at narrow widths when a browser is available. Deployment outcome reported separately.
+
+## 2026-12-25 — Recent character and community records
+
+Baseline: fd923bfff6d907efd2e14f221d88883714a33fb8. Read the current tree, recent commits and quality log. No AGENTS.md was present. Compared against the previous field-index review and inspected the changed Nell Ardent, human guide, character index and Mycelial community records. Checked their internal links and local anchors against the current tree. No broken targets found. Nell uses the shared character stylesheet and reserved portrait.
+
+No demonstrated defect required a site change in this batch. Visual rendering and external links remain unverified. Next review should cover new changes since this baseline.
