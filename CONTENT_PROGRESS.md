@@ -95,3 +95,7 @@ Checked HTML structure, IDs and relative links. Next batch: inspect current main
 Base: 1c5893411fd77e9c151106f5541dbbeee4d043d9. Read current tree, recent commits, content log, character template, Sapphiron and human records. No AGENTS.md was present. Added Nell Ardent, a human stage director travelling with an independent company. Her record covers rehearsal work, personal habits, history and a performance adapted to a courtyard. Connected the character index and human guide.
 
 Reused the shared template and stylesheet and reserved the portrait for the creator. Checked HTML structure, IDs and relative links. Existing characters and creator decisions remain unchanged. Next batch: inspect current main and select a distinct gap.
+
+## 2026-12-25 — Perrin Rill, market negotiator
+
+Base 7b28c27b1af36ff445d629f18c30816f2463254b. Added an independent Kenku negotiator with a history of travelling with a Flight, work arranging deliveries, and an account of a scheduling misunderstanding. Linked the record from the character index and Kenku guide. Used the shared character template and reserved the portrait for the creator. Checked HTML structure, IDs and relative links. Existing characters and species biology remain unchanged.
