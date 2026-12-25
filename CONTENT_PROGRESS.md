@@ -89,3 +89,9 @@ Base: 86284f964f9db2340952cd6932c61b1669701ca5. Read current tree, recent commit
 Linked the companion from MYC—001 and the existing Hyssop and Vela Morn records from the new guide. Shared sapphire/gold styles, field index and margin notes are retained. The origins of consciousness and ancient traces remain open. No creator-reserved material or illustrations were changed.
 
 Checked HTML structure, IDs and relative links. Next batch: inspect current main and creator additions before selecting another substantive gap.
+
+## 2026-12-25 — Nell Ardent, travelling stage director
+
+Base: 1c5893411fd77e9c151106f5541dbbeee4d043d9. Read current tree, recent commits, content log, character template, Sapphiron and human records. No AGENTS.md was present. Added Nell Ardent, a human stage director travelling with an independent company. Her record covers rehearsal work, personal habits, history and a performance adapted to a courtyard. Connected the character index and human guide.
+
+Reused the shared template and stylesheet and reserved the portrait for the creator. Checked HTML structure, IDs and relative links. Existing characters and creator decisions remain unchanged. Next batch: inspect current main and select a distinct gap.
