@@ -99,3 +99,7 @@ Reused the shared template and stylesheet and reserved the portrait for the crea
 ## 2026-12-25 — Perrin Rill, market negotiator
 
 Base 7b28c27b1af36ff445d629f18c30816f2463254b. Added an independent Kenku negotiator with a history of travelling with a Flight, work arranging deliveries, and an account of a scheduling misunderstanding. Linked the record from the character index and Kenku guide. Used the shared character template and reserved the portrait for the creator. Checked HTML structure, IDs and relative links. Existing characters and species biology remain unchanged.
+
+## 2026-12-26 — Ada Vey
+
+Base b3ba56ac5d503571007d9fb525cb8e0686e5de1a. Added an independent Siren oral historian, linked from the character index and Siren guide. Used the shared template and reserved the portrait. Checked IDs and relative links. Next review current main before expanding.
